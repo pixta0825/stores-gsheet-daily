@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:10:06.505Z",
+  "generatedAt": "2026-12-01T23:10:05.882Z",
   "source": "STORES 公式 retail API /sales_channels（sync-stores-master.js）",
   "storeCount": 12,
   "stores": [
@@ -10,12 +10,12 @@
       "salesChannelId": null
     },
     {
-      "rawName": "Y!Y! hands 名古屋店",
-      "name": "Y!Y! hands 名古屋店",
+      "rawName": "YASUMI LAB NAGOYA【ぬいぐるみ作りの専門店】（旧Y!Y! hands 名古屋店）",
+      "name": "YASUMI LAB NAGOYA【ぬいぐるみ作りの専門店】（旧Y!Y! hands 名古屋店）",
       "slug": "yyhands_nagoya",
       "salesChannelId": "681b02b1b7ac330049f2abcc",
       "officialName": "YY名古屋",
-      "prevName": "Y!Y! hands 名古屋"
+      "prevName": "Y!Y! hands 名古屋店"
     },
     {
       "rawName": "Y!Y! hands TOKYO",
